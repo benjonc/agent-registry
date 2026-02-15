@@ -1,0 +1,22 @@
+{
+  "name": "agent-registry",
+  "version": "0.1.0",
+  "description": "Agent 仓库 - 存储和管理各类 Agent 描述",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest"
+  },
+  "keywords": ["agent", "registry", "ai"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "yaml": "^2.3.0"
+  }
+}
